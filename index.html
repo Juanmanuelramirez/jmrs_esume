@@ -163,9 +163,9 @@
         document.addEventListener('DOMContentLoaded', function() {
             const skillsData = {
                 "Data Architecture & Engineering": ["Distributed Systems", "Modern Data Architectures", "Real-Time & Batch Processing", "Data Modeling", "Data Quality", "Data Governance", "Secure Data Practices"],
-                "Cloud & Big Data Platforms": ["AWS", "GCP", "Azure", "Spark", "Kafka", "Airflow", "Kubernetes", "Jenkins", "Terraform"],
-                "Leadership & Methodology": ["People Management", "Technical Mentorship", "Agile", "Scrum", "Kanban", "SAFe", "SDLC", "Stakeholder Management"],
-                "Programming & Tools": ["Python", "Java", "Scala", "SQL", "JavaScript", "Jira", "Bitbucket", "Git"]
+                "Cloud & Big Data Platforms": ["AWS (VPC, Subnets, IAM, SQS, S3, SageMaker)", "GCP", "Azure", "Spark", "Kafka", "Airflow", "Kubernetes", "Jenkins", "Terraform", "CI/CD"],
+                "Leadership & Methodology": ["People Management", "Technical Mentorship", "Agile", "Scrum", "Kanban", "SAFe", "SDLC", "Stakeholder Management", "Well-Architectured Framework", "TOGAF"],
+                "Programming & Tools": ["Python", "Java (Spring Boot)", "Scala", "SQL", "JavaScript (Node.js, React)", "Jira", "Bitbucket", "Git", "APIgee", "Liferay"]
             };
 
             const experienceData = [
@@ -174,9 +174,9 @@
                     company: "Deloitte",
                     period: "May 2024 - Present",
                     details: [
-                        "Owned the architectural design and migration of a global IAM platform on GCP, a critical component for the firm's data security and governance strategy.",
-                        "Drove a 35% improvement in resource provisioning efficiency and ensured compliance with enterprise-grade security policies for accessing sensitive data systems.",
-                        "Led collaboration between five global business units, including Engineering, Product, and Operations, to establish a unified cloud governance framework."
+                        "Directed the full-cycle migration of a global IAM platform to support secure access to GCP, improving resource provisioning efficiency by 35%.",
+                        "Ensured compliance with enterprise-grade security policies and coordinated five global business units under a unified cloud governance strategy.",
+                        "Collaborated with engineering, security, and operations to improve overall access governance and adhere to compliance standards."
                     ],
                     skills: ["GCP", "Secure Data Practices", "Data Governance", "Stakeholder Management", "People Management"]
                 },
@@ -185,43 +185,45 @@
                     company: "Freelance",
                     period: "Jan 2023 - May 2024",
                     details: [
-                        "Guided organizations in adopting Agile frameworks with a focus on engineering excellence, mentoring teams on best practices and improving technical workflows to accelerate value delivery.",
-                        "Architected and managed the development of an automated data pipeline for a high-volume campaign system using AWS SQS and CodePipeline, which increased event attendance by 40%.",
-                        "Implemented and optimized CI/CD pipelines, significantly improving code quality, system performance, and deployment frequency."
+                        "Architected and developed an automated call system for marketing campaigns using AWS, resulting in a 40% increase in event attendance.",
+                        "Designed the cloud infrastructure leveraging AWS services including VPC, Subnets, IAM, SQS for messaging, CodePipeline for CI/CD, and SageMaker for ML capabilities.",
+                        "Guided organizations in adopting Scrum, addressing impediments like resistance to change and lack of leadership buy-in to foster a culture of continuous improvement."
                     ],
-                    skills: ["AWS", "Agile", "Technical Mentorship", "Real-Time & Batch Processing", "Jenkins", "Python"]
+                    skills: ["AWS (VPC, Subnets, IAM, SQS, S3, SageMaker)", "Agile", "Technical Mentorship", "CI/CD", "Python", "Scrum"]
                 },
                 {
                     role: "Senior Project Manager",
-                    company: "Ogilvy",
+                    company: "Ogilvy (Client: CEMEX)",
                     period: "Aug 2022 - Jan 2023",
                     details: [
-                        "Led a cross-functional team in the architectural redesign of CEMEX's digital platform, leveraging Azure DevOps, Jenkins, and CI/CD to manage the end-to-end development lifecycle.",
-                        "Drove technical excellence by establishing best practices for system design, code reviews, and performance optimization.",
-                        "Responsible for technical planning, resource allocation, stakeholder negotiation, and budget management for large-scale engineering projects."
+                        "Led the successful Agile transformation for CEMEX, improving team collaboration and accelerating time-to-market.",
+                        "Managed the redesign of CEMEX's portal, incorporating a new tone of voice focused on sustainability and innovation.",
+                        "Technical environment included Azure, Liferay, Azure DevOps, Jenkins, CI/CD, VPC, Subnets, JavaScript, Angular, Node.js, Python, and APIgee."
                     ],
-                    skills: ["Azure", "Jenkins", "SDLC", "Stakeholder Management", "People Management", "Git"]
+                    skills: ["Azure", "Jenkins", "SDLC", "Stakeholder Management", "People Management", "Git", "JavaScript (Node.js, React)", "APIgee", "Liferay"]
                 },
                 {
                     role: "Senior Project Manager",
                     company: "Globant (Client: Fiserv)",
                     period: "May 2021 - Aug 2022",
                     details: [
-                        "Led distributed engineering teams across LATAM, India, and the U.S. in the development and operation of a mission-critical B2B financial services platform (PaaS).",
-                        "Owned the architecture, performance, and reliability of large-scale batch and real-time data processing systems built on an AWS-native stack (S3, SQS, CodePipelines), Java (Spring Boot), and microservices.",
-                        "Implemented robust Agile metrics and feedback mechanisms to monitor team performance and system health, improving productivity and customer satisfaction for financial institutions like HSBC and Metabank."
+                        "Led distributed engineering teams (LATAM, India, USA) in developing a mission-critical PaaS for financial services.",
+                        "Owned the architecture and reliability of a large-scale data processing system on an AWS-native stack, including S3 Buckets, SQS, and CodePipelines.",
+                        "The platform utilized a microservices architecture with Java (Spring Boot) and ReactJS, serving clients like HSBC and Metabank.",
+                        "Implemented robust Agile metrics and feedback mechanisms to monitor project progress and optimize team performance."
                     ],
-                    skills: ["AWS", "Real-Time & Batch Processing", "Java", "Agile", "People Management", "Distributed Systems", "Jira"]
+                    skills: ["AWS (VPC, Subnets, IAM, SQS, S3, SageMaker)", "Real-Time & Batch Processing", "Java (Spring Boot)", "Agile", "People Management", "Distributed Systems", "Jira", "JavaScript (Node.js, React)"]
                 },
                 {
                     role: "Senior Project Manager & Agile Consultant",
                     company: "Racoon",
                     period: "Mar 2020 - May 2021",
                     details: [
-                        "Acted as a technical mentor and consultant for clients like Pepsico and Edenred, implementing Scrum and fostering a culture of continuous learning and engineering excellence.",
-                        "Designed and delivered technical training paths and workshops on GCP, DevOps, and Kubernetes, successfully upskilling client engineering teams."
+                        "Provided Agile training, coaching, and mentoring to clients such as Pepsico, Edenred, and Rotoplas, facilitating the successful integration of Scrum.",
+                        "Developed and delivered technical training courses on GCP, DevOps, Scrum, and Kubernetes, effectively upskilling client engineering teams.",
+                        "Authored ebooks on Scrum principles: 'Reflexiones de un Scrum Master' and 'Reflexiones de un Product Owner'."
                     ],
-                    skills: ["Scrum", "Technical Mentorship", "GCP", "Kubernetes", "Agile", "Python"]
+                    skills: ["Scrum", "Technical Mentorship", "GCP", "Kubernetes", "Agile", "Python", "Jenkins"]
                 }
             ];
             
